@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para ti ❤️</title>
+<style>
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    min-height:100vh;
+    font-family: Georgia, "Times New Roman", serif;
+    color:#fff;
+    background:
+      radial-gradient(circle at 50% 10%, rgba(130,0,35,.32), transparent 35%),
+      linear-gradient(180deg,#050305 0%,#120307 52%,#050203 100%);
+    overflow-x:hidden;
+  }
+  .stars,.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+  .stars span{
+    position:absolute;width:3px;height:3px;border-radius:50%;
+    background:#ffb6c1;opacity:.55;animation:twinkle 3s infinite ease-in-out;
+  }
+  .heart{
+    position:absolute;color:#ff6b81;font-size:18px;opacity:.18;
+    animation:float 9s linear infinite;
+  }
+  @keyframes twinkle{50%{opacity:1;transform:scale(1.8)}}
+  @keyframes float{
+    from{transform:translateY(110vh) rotate(0deg);opacity:0}
+    15%{opacity:.25}
+    85%{opacity:.2}
+    to{transform:translateY(-15vh) rotate(25deg);opacity:0}
+  }
+  .page{position:relative;z-index:1;max-width:900px;margin:auto;padding:28px 16px 70px}
+  .hero{text-align:center;padding:28px 8px 18px}
+  .script{
+    font-family:"Brush Script MT","Segoe Script",cursive;
+    font-size:clamp(58px,13vw,112px);
+    line-height:.9;color:#fff;
+    text-shadow:0 0 12px #ff5570,0 0 32px rgba(255,70,100,.7);
+    margin:0 0 16px;
+  }
+  .subtitle{font-size:clamp(19px,4vw,30px);line-height:1.35;margin:0 auto 22px;color:#f8e9eb}
+  .ornament{color:#ff8495;font-size:30px;letter-spacing:14px}
+  .photo-wrap{
+    margin:18px auto 28px;
+    border:1px solid rgba(255,145,160,.75);
+    border-radius:30px;padding:8px;
+    background:rgba(255,255,255,.03);
+    box-shadow:0 0 35px rgba(255,35,75,.22), inset 0 0 30px rgba(255,60,80,.08);
+  }
+  .photo-wrap img{display:block;width:100%;border-radius:23px}
+  .letter{
+    background:linear-gradient(145deg,rgba(45,12,18,.88),rgba(17,7,10,.92));
+    border:1px solid rgba(255,115,135,.55);
+    border-radius:24px;padding:30px 24px;
+    box-shadow:0 15px 45px rgba(0,0,0,.35),0 0 25px rgba(255,40,70,.12);
+    margin:24px 0;
+  }
+  .letter p{font-size:clamp(19px,3.5vw,25px);line-height:1.7;text-align:center;margin:0 0 18px}
+  .highlight{color:#ff7084}
+  .continue{
+    display:inline-block;margin-top:10px;padding:15px 28px;border-radius:999px;
+    border:1px solid #ff7186;color:#fff;text-decoration:none;
+    background:rgba(255,60,85,.12);box-shadow:0 0 20px rgba(255,60,85,.25);
+    transition:.25s;cursor:pointer;font-size:17px
+  }
+  .continue:hover{transform:translateY(-2px);background:rgba(255,60,85,.22)}
+  .question{
+    text-align:center;padding:42px 12px 18px;
+  }
+  .question h2{
+    font-family:"Brush Script MT","Segoe Script",cursive;
+    font-size:clamp(44px,10vw,80px);font-weight:400;margin:0 0 18px;
+    color:#fff;text-shadow:0 0 16px rgba(255,70,100,.7)
+  }
+  .question p{font-size:clamp(24px,5vw,40px);line-height:1.35;margin:0}
+  .buttons{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:28px}
+  .yes{background:#c92748;border-color:#ff8497}
+  .footer{text-align:center;margin-top:45px;color:#caaeb3;font-size:14px}
+  .seal{font-size:38px;margin:15px}
+  .fade{opacity:0;transform:translateY(20px);transition:1s}
+  .fade.show{opacity:1;transform:none}
+  @media(max-width:600px){.letter{padding:24px 17px}.page{padding-left:12px;padding-right:12px}}
+</style>
+</head>
+<body>
+<div class="stars" id="stars"></div>
+<div class="hearts" id="hearts"></div>
+
+<main class="page">
+  <section class="hero fade">
+    <div class="script">Para ti ♡</div>
+    <p class="subtitle">Tú y yo, nuestro mejor capítulo<br>está por escribirse...</p>
+    <div class="ornament">♡ ── ∿ ── ♡</div>
+  </section>
+
+  <section class="photo-wrap fade">
+    <img src="portada.jpg" alt="Nuestro momento especial">
+  </section>
+
+  <section class="letter fade">
+    <p>Hay personas que llegan a nuestra vida sin avisar y, poco a poco, empiezan a ocupar un lugar que ya no queremos perder.</p>
+    <p>Contigo descubrí que algunos momentos sencillos pueden convertirse en recuerdos enormes, y que una sonrisa puede cambiar completamente un día.</p>
+    <p>No quiero que seas <span class="highlight">una historia más</span> en mi vida. Quiero que seas esa persona con la que me quede cuando el tiempo pase y todo cambie.</p>
+    <p>Por eso hoy quiero preguntarte algo sencillo, pero que significa muchísimo para mí...</p>
+    <div style="text-align:center"><a class="continue" href="#pregunta">Continúa ❤️</a></div>
+  </section>
+
+  <section id="pregunta" class="question fade">
+    <div class="seal">♡</div>
+    <h2>Una pregunta para ti...</h2>
+    <p>¿Me permites llamarte <span class="highlight">novia</span><br>y caminar a tu lado cada día?</p>
+    <div class="buttons">
+      <a class="continue yes" href="#final">Sí, quiero ❤️</a>
+      <a class="continue" href="#final">Quiero pensarlo... 🥹</a>
+    </div>
+  </section>
+
+  <section id="final" class="letter fade">
+    <p><span class="highlight">Entonces hagamos que este sea el comienzo de algo hermoso.</span></p>
+    <p>Que vengan más momentos, más risas, más aventuras y muchos recuerdos juntos.</p>
+    <p>Gracias por llegar a mi vida. ❤️</p>
+    <div style="text-align:center;font-size:42px;margin-top:12px">❤️</div>
+  </section>
+
+  <div class="footer">Hecho con cariño, especialmente para ti ✨</div>
+</main>
+
+<script>
+  const stars=document.getElementById('stars');
+  const hearts=document.getElementById('hearts');
+
+  for(let i=0;i<55;i++){
+    const s=document.createElement('span');
+    s.style.left=Math.random()*100+'%';
+    s.style.top=Math.random()*100+'%';
+    s.style.animationDelay=(Math.random()*3)+'s';
+    stars.appendChild(s);
+  }
+
+  for(let i=0;i<24;i++){
+    const h=document.createElement('div');
+    h.className='heart';
+    h.textContent=['♡','♥','❤'][Math.floor(Math.random()*3)];
+    h.style.left=Math.random()*100+'%';
+    h.style.animationDelay=(Math.random()*9)+'s';
+    h.style.animationDuration=(7+Math.random()*7)+'s';
+    h.style.fontSize=(14+Math.random()*22)+'px';
+    hearts.appendChild(h);
+  }
+
+  const observer=new IntersectionObserver(entries=>{
+    entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')});
+  },{threshold:.12});
+  document.querySelectorAll('.fade').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
